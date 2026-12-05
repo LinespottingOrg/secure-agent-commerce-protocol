@@ -1,10 +1,12 @@
 # New Work Item Proposal (NWIP) – Draft for SIS / ISO
 
+**Status**: Proposal only. SACP is an open draft from LineSpotting AB. This text has been proposed to ISO/TC 321 via SIS. It is not an ISO standard, and it is not a certification.
+
 **Proposed title**: Transaction assurance in E-commerce — Principles and framework for AI agent-assisted commerce (SACP / Agent Trade Standard)
 
 **Proposed committee**: ISO/TC 321 (Transaction assurance in E-commerce), Working Group 5 (AI application)
 
-**Document type**: International Standard (multi-part) or Technical Specification initially
+**Proposed document type**: International Standard (multi-part) or Technical Specification initially, if ISO adopts the proposal. This repository does not publish an ISO standard.
 
 ## Scope
 This document specifies principles, data models, and interface requirements for AI agents to discover, evaluate, and initiate purchases of goods and services in e-commerce environments while maintaining transaction assurance, consumer protection, and merchant control.
@@ -47,8 +49,8 @@ SDG 8 (Decent work and economic growth), SDG 9 (Industry, innovation and infrast
 5. Extensions and versioning
 
 ## Next steps for SIS
-1. Contact SIS via https://www.sis.se/delta-och-paverka/ to register interest and submit this NWIP.
-2. SIS assesses national interest and routes to ISO/TC 321.
+1. This proposal has been sent to ISO/TC 321 via SIS. ISO has not adopted it.
+2. SIS assesses national interest and routes within ISO/TC 321.
 3. LineSpotting offers to provide project leadership and reference implementation.
 
 Prepared by LineSpotting AB, December 2026.

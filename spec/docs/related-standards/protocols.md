@@ -124,13 +124,13 @@ No. The draft files do not contain ACP, UCP, or AP2 message formats, so this pag
 
 ## ISO/TC 321
 
-The NWIP is a proposal via SIS. It is not published by ISO. LineSpotting AB prepared it in December 2026 and points the next step at [SIS](https://www.sis.se/delta-och-paverka/), which would assess national interest and route toward ISO/TC 321. The proposal text is on [/nwip/](https://agenthandelstandard.se/nwip/).
+The NWIP is a proposal via SIS. It is not published by ISO. LineSpotting AB prepared it in December 2026 and has proposed it to ISO/TC 321 via [SIS](https://www.sis.se/delta-och-paverka/). ISO has not adopted it. The proposal text is on [/nwip/](https://agenthandelstandard.se/nwip/).
 
 [ISO/TC 321](https://www.iso.org/committee/7145156.html) exists. Its title is Transaction assurance in E-commerce. The public roster includes Working Group 5, AI application, which is the working group the NWIP names. That fact does not make this draft an ISO work item or an adopted standard.
 
 ### Is the NWIP an ISO standard?
 
-No. It is a proposal prepared by LineSpotting AB in December 2026 for submission via SIS. Read it at [/nwip/](https://agenthandelstandard.se/nwip/).
+No. It is a proposal prepared by LineSpotting AB in December 2026 and proposed via SIS. ISO has not adopted it. Read it at [/nwip/](https://agenthandelstandard.se/nwip/).
 
 ### Does TC 321 exist?
 

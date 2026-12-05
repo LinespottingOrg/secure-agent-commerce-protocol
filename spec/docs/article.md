@@ -14,7 +14,7 @@ The calls named in this draft are discovery, catalog search, one product, a ship
 
 The shop still owns the goods, the price, the stock, and the customer. The agent is a buyer. It is not the seller. A reference plugin returns the checkout URL. It does not take the payment.
 
-The open draft is free to read. Reference plugins are free software under the Apache License 2.0. A verification mark is not part of this specification, and a copied image is not a certificate.
+The open draft is free to read. Reference plugins are free software under the Apache License 2.0. This specification defines no verification mark and no certification.
 
 ## Why one standard
 
@@ -22,7 +22,7 @@ Each shop speaks its own private API today. An agent that learns one dialect can
 
 ## This is a draft
 
-This document is not an ISO standard. A New Work Item proposal for SIS and ISO/TC 321 is written in this repository. It has not been submitted, and ISO has not adopted it. Three discovery names are still in use, and they are not unified. The OpenAPI document defines the calls with request and response schemas. The REST profile is a draft too. English is the language of the rules.
+This document is not an ISO standard. A New Work Item proposal for ISO/TC 321 via SIS is written in this repository. It has been proposed. ISO has not adopted it. Three discovery names are still in use, and they are not unified. The OpenAPI document defines the calls with request and response schemas. The REST profile is a draft too. English is the language of the rules.
 
 ## The future this draft is for
 

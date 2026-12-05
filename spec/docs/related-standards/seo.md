@@ -330,7 +330,7 @@ The only privacy policy URL is https://linespotting.com/privacy-policy/.
 
 ### Can public text on this standard site state a price?
 
-The draft text does not state a price for an API call. Reference plugins in this repository are free software. A verification mark, where a site sells one, is not part of this specification.
+The draft text does not state a price for an API call. Reference plugins in this repository are free software. This specification defines no verification mark and no certification.
 
 ### Should a merchant repeat keywords to rank?
 

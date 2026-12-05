@@ -21,7 +21,7 @@ class Sacp extends Module
         $this->bootstrap = true;
         parent::__construct();
         $this->displayName = $this->l('SACP');
-        $this->description = $this->l('Secure Agent Commerce Protocol discovery, catalog and checkout handoff. Does not take card payments.');
+        $this->description = $this->l('SACP discovery, catalog and checkout handoff. Does not take card payments.');
     }
 
     public function install(): bool

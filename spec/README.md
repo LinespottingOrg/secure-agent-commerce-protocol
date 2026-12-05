@@ -1,4 +1,4 @@
-# Secure Agent Commerce Protocol, draft 1.3.0
+# SACP, draft 1.3.0
 
 Specification text for the Agent Trade Standard (SACP).
 
@@ -16,7 +16,7 @@ Specification text for the Agent Trade Standard (SACP).
 
 Specification text is © 2026 LineSpotting AB and licensed under [CC BY 4.0](../LICENSE-spec).
 
-This text is adapted from the AgentHandel Standard draft at commit `fe1ad47` of `LinespottingOrg/AgentHandelStandard`. The expansion was renamed from Swedish Agent Commerce Protocol to Secure Agent Commerce Protocol. The public name is Agent Trade Standard (SACP).
+This text is adapted from the AgentHandel Standard draft at commit `fe1ad47` of `LinespottingOrg/AgentHandelStandard`. Earlier drafts used the expansion Swedish Agent Commerce Protocol. The public name in this draft is Agent Trade Standard (SACP). The spelled-out expansion is not fixed in this text.
 
 Schema `$id` values and problem `type` URIs remain on `https://agenthandelstandard.se/` for this draft. The site for the standard is https://agenttradestandard.org.
 

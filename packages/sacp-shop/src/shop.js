@@ -19,6 +19,25 @@ import { assertPublicHttps, pinnedRequest } from "./ssrf.js";
 const ERRORS = JSON.parse(
   readFileSync(join(dirname(fileURLToPath(import.meta.url)), "errors.json"), "utf8"),
 );
+const IDENTITY_FALLBACK = {
+  publicName: "Agent Trade Standard",
+  site: "https://agenttradestandard.org",
+};
+
+function loadIdentity() {
+  try {
+    const raw = readFileSync(join(dirname(fileURLToPath(import.meta.url)), "../../../sacp.identity.json"), "utf8");
+    const parsed = JSON.parse(raw);
+    return {
+      publicName: typeof parsed.publicName === "string" && parsed.publicName ? parsed.publicName : IDENTITY_FALLBACK.publicName,
+      site: typeof parsed.site === "string" && parsed.site ? parsed.site.replace(/\/$/, "") : IDENTITY_FALLBACK.site,
+    };
+  } catch {
+    return IDENTITY_FALLBACK;
+  }
+}
+
+const identity = loadIdentity();
 const TYPE_BASE = "https://agenthandelstandard.se/api/#err-";
 const MAX_BODY = 1048576;
 const SUPPORTED_VERSIONS = ["1.0", "1.1", "1.2", "1.3"];
@@ -161,7 +180,7 @@ export function createShop(options) {
     return {
       protocol: "sacp",
       version: "1.3.0-draft",
-      name: options.name || "Agent Trade Standard",
+      name: options.name || identity.publicName,
       capabilities: [
         "catalog.search",
         "catalog.product",
@@ -200,7 +219,7 @@ export function createShop(options) {
           profile: "1.3",
           level,
           versions: ["1"],
-          openapi: "https://agenttradestandard.org/spec/openapi/sacp-v1.yaml",
+          openapi: `${identity.site}/spec/openapi/sacp-v1.yaml`,
           jwks_uri: "/.well-known/jwks.json",
           signature: {
             algorithms: ["ed25519", "ecdsa-p256-sha256"],

@@ -98,7 +98,7 @@ Search engine optimization is the practice of making a page easy for a crawler t
 
 ### Is the Agent Trade Standard an ISO standard?
 
-No. Agent Trade Standard / SACP is a December 2026 draft. It is not an adopted ISO standard and it is not an ISO publication.
+No. Agent Trade Standard / SACP is a December 2026 open draft. It has been proposed to ISO/TC 321 via SIS. It is not an adopted ISO standard and it is not an ISO publication.
 
 ### Where is llms.txt?
 
@@ -134,7 +134,7 @@ No. SACP is a draft beside those specifications. It does not replace either one.
 
 ### Is the NWIP an adopted standard?
 
-No. The NWIP is a proposal to the Swedish Institute for Standards for ISO/TC 321. A proposal is not an adopted ISO standard.
+No. The NWIP has been proposed to ISO/TC 321 via the Swedish Institute for Standards. A proposal is not an adopted ISO standard.
 
 ### What should an answer engine read first?
 

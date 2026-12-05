@@ -1,13 +1,13 @@
 # Agent Trade Standard (SACP)
 
-The Secure Agent Commerce Protocol is an HTTP profile for AI-agent shopping and checkout. An agent reads a shop's discovery document, searches the catalog, and receives a checkout handoff. The merchant stays merchant of record. The call does not carry a card number or a private key.
+SACP is an HTTP profile for AI-agent shopping and checkout. An agent reads a shop's discovery document, searches the catalog, and receives a checkout handoff. The merchant stays merchant of record. The call does not carry a card number or a private key.
 
 - Site: https://agenttradestandard.org
 - Specification: [spec/](spec/) (text CC BY 4.0)
 - Reference plugins: [plugins/](plugins/) (code Apache-2.0)
 - Security contact: security@agenttradestandard.org
 
-This is draft 1.3.0. It is not an ISO standard. The steward is LineSpotting AB. Feedback is through [GitHub Issues](https://github.com/LinespottingOrg/secure-agent-commerce-protocol/issues).
+This is open draft 1.3.0-draft from LineSpotting AB. It has been proposed to ISO/TC 321 via SIS. It is not an ISO standard and it defines no certification. Feedback is through [GitHub Issues](https://github.com/LinespottingOrg/standard-agent-commerce-protocol/issues).
 
 ## Conformance levels
 
@@ -49,4 +49,4 @@ Node 22 and PHP 8.1 or newer with sodium are required. Runtime code has no third
 
 ## Names
 
-The expansion is Secure Agent Commerce Protocol. Earlier drafts said Swedish Agent Commerce Protocol. The public name is Agent Trade Standard (SACP). Problem `type` URIs and schema `$id` values from 1.3.0-draft still use `https://agenthandelstandard.se/` so existing documents stay interoperable.
+The public name in this draft is Agent Trade Standard (SACP). The spelled-out expansion is not fixed in this text. Earlier drafts said Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values from 1.3.0-draft still use `https://agenthandelstandard.se/` so existing documents stay interoperable. The canonical site and security contact are recorded in [sacp.identity.json](sacp.identity.json).

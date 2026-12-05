@@ -1,6 +1,6 @@
 # Security review, 5 December 2026
 
-Review of the reference plugins and the shared shop library against the Secure Agent Commerce Protocol REST profile 1.3.0-draft, OWASP ASVS level 2 in the areas that apply to this HTTP service, and the platform notes in the task: WordPress nonces and capabilities, Shopify HMAC, Magento ACL, RFC 9421, webhook SSRF, rate limits, and secrets.
+Review of the reference plugins and the shared shop library against the SACP REST profile 1.3.0-draft, OWASP ASVS level 2 in the areas that apply to this HTTP service, and the platform notes in the task: WordPress nonces and capabilities, Shopify HMAC, Magento ACL, RFC 9421, webhook SSRF, rate limits, and secrets.
 
 Scope: `packages/sacp-shop`, `packages/sacp-shop-php`, and `plugins/woocommerce`, `plugins/shopify`, `plugins/magento`, `plugins/prestashop`, `plugins/generic`. No card data is accepted. Checkout is `human_handoff`.
 

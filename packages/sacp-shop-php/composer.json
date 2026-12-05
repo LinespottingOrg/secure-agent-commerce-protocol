@@ -1,6 +1,6 @@
 {
   "name": "agenttradestandard/sacp-shop-php",
-  "description": "PHP reference for the Secure Agent Commerce Protocol shop profile. No card data.",
+  "description": "PHP reference for the SACP shop profile. No card data.",
   "license": "Apache-2.0",
   "type": "library",
   "require": {

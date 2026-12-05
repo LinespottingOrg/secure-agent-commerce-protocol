@@ -1,6 +1,6 @@
 # SACP for WooCommerce
 
-Apache-2.0 reference plugin. It serves the Secure Agent Commerce Protocol on a WooCommerce shop and hands checkout to the existing WooCommerce checkout. It does not register a payment gateway and it does not read card data.
+Apache-2.0 reference plugin. It serves SACP on a WooCommerce shop and hands checkout to the existing WooCommerce checkout. It does not register a payment gateway and it does not read card data.
 
 ## Install
 

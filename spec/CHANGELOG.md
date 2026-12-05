@@ -2,7 +2,7 @@
 
 What changed in each version of the Agent Trade Standard (SACP).
 
-The public name is Agent Trade Standard. The expansion is Secure Agent Commerce Protocol. Drafts through 1.3.0-draft were first published as AgentHandel Standard, with the expansion Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values still use `https://agenthandelstandard.se/` so this draft stays interoperable. The human-readable home is https://agenttradestandard.org.
+The public name in this draft is Agent Trade Standard (SACP). The spelled-out expansion is not fixed in this text. Drafts through 1.3.0-draft were first published as AgentHandel Standard, with the expansion Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values still use `https://agenthandelstandard.se/` so this draft stays interoperable. The human-readable home is https://agenttradestandard.org.
 
 ## 1.3.0-draft · 2026-12-05
 
@@ -22,7 +22,7 @@ Minor version. Additive. A shop that does not advertise `rest.profile` behaves a
 - Added from community feedback: [agent behaviour typologies](https://agenthandelstandard.se/phases/#agent-typologies). Fraud and AML monitoring should score declared agent traffic against agent-specific baselines, per mandate and per agent key. The signals a shop can pass to PSP or bank screening are listed.
 - Added from community feedback: [the mandate as a signed, scoped, expiring token](https://agenthandelstandard.se/authority/#signed-token), verified through JWKS and bound to the agent key.
 - Added from community feedback: [discovery first](https://agenthandelstandard.se/phases/#discovery-first). A shop can implement the shopping phase alone and claim `rest-core`.
-- Fixed in the site review: the Content-Security-Policy no longer lists a hash for each JSON-LD block (a data block is never executed, so the hashes were not needed), which keeps the header well under the 2000-character limit of the host. The pages that listed Verification mark twice in the menu no longer do.
+- Fixed in the site review: the Content-Security-Policy no longer lists a hash for each JSON-LD block (a data block is never executed, so the hashes were not needed), which keeps the header well under the 2000-character limit of the host. The pages that repeated one menu label no longer do.
 
 ## 1.2.0-draft · 2026-12-04
 

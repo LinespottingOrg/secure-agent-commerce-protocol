@@ -174,7 +174,7 @@ final class Shop
         return [
             'protocol' => 'sacp',
             'version' => '1.3.0-draft',
-            'name' => $this->config['name'] ?? 'Agent Trade Standard',
+            'name' => $this->config['name'] ?? $this->identity()['publicName'],
             'capabilities' => ['catalog.search', 'catalog.product', 'shipping.quote', 'negotiation.offer', 'collection.items', 'checkout.handoff', 'checkout.status', 'terms.binding', 'agent.lane', 'rest.profile'],
             'endpoints' => [
                 'catalog_search' => $base . '/catalog/search',
@@ -197,6 +197,42 @@ final class Shop
                 ],
             ],
         ];
+    }
+
+    /** @return array{publicName:string,site:string} */
+    private function identity(): array
+    {
+        static $cached = null;
+        if (is_array($cached)) {
+            return $cached;
+        }
+        $fallback = [
+            'publicName' => 'Agent Trade Standard',
+            'site' => 'https://agenttradestandard.org',
+        ];
+        $dir = __DIR__;
+        for ($i = 0; $i < 6; $i++) {
+            $candidate = $dir . '/sacp.identity.json';
+            if (is_file($candidate)) {
+                $parsed = json_decode((string) file_get_contents($candidate), true);
+                if (is_array($parsed)) {
+                    $name = $parsed['publicName'] ?? '';
+                    $site = $parsed['site'] ?? '';
+                    $cached = [
+                        'publicName' => is_string($name) && $name !== '' ? $name : $fallback['publicName'],
+                        'site' => is_string($site) && $site !== '' ? rtrim($site, '/') : $fallback['site'],
+                    ];
+                    return $cached;
+                }
+            }
+            $parent = dirname($dir);
+            if ($parent === $dir) {
+                break;
+            }
+            $dir = $parent;
+        }
+        $cached = $fallback;
+        return $cached;
     }
 
     private function dispatch(string $method, array $route, ?array $data, array $phase, ?string $keyid, int $now, array $headers): array

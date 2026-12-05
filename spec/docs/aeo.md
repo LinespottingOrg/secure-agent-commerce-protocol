@@ -69,7 +69,7 @@ AEO here means Answer Engine Optimization: a machine-readable /llms.txt, a page 
 
 ### Is Agent Trade Standard an ISO standard?
 
-No. Agent Trade Standard is draft 1.2.0, December 2026. It is not an ISO standard.
+No. Agent Trade Standard is open draft 1.3.0-draft. It has been proposed to ISO/TC 321 via SIS. It is not an ISO standard.
 
 ### Does this extension change the canonical discovery example?
 
@@ -95,9 +95,9 @@ WooCommerce (PHP), custom storefronts (the site's own language), Shopify (Liquid
 
 The draft pages, the OpenAPI document, the JSON Schemas, and the discovery example are open. The specification text is CC BY 4.0. Reference plugins are free software under the Apache License 2.0.
 
-### What does the Verification Mark cost?
+### Does SACP include a verification mark or a certification?
 
-The Agent Trade Standard Verification Mark costs 5 USD. LineSpotting AB issues it only on this site. A certificate is valid only while this site lists that certificate id. A copied image is not a certificate. It is not an ISO certification.
+No. This draft defines no verification mark, no certificate, and no certification. It has been proposed to ISO/TC 321 via SIS. It is not an ISO standard.
 
 ### Who stays merchant of record?
 
