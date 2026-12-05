@@ -1,6 +1,6 @@
 # Related standards
 
-Agent Trade Standard / SACP is a December 2026 draft beside these specifications. It is not a replacement for them, and it is not an ISO publication.
+Agentic Trade Standard / SACP is a December 2026 draft beside these specifications. It is not a replacement for them, and it is not an ISO publication.
 
 > Note from 1.3.0-draft: this page analyses the 1.0.0 OpenAPI skeleton (no response schemas, bodies as open objects). The OpenAPI document of 1.3.0-draft supersedes it: see [OpenAPI](https://agenthandelstandard.se/spec/) and the [REST profile](https://agenthandelstandard.se/api/). Statements below about the skeleton describe 1.0.0.
 
@@ -86,7 +86,7 @@ Reference plugins are free software under the Apache License 2.0 in this reposit
 
 ### What does Related Standards mean?
 
-Related Standards is the map of public specifications this December 2026 draft sits beside. It is not a claim that Agent Trade Standard or SACP replaces those specifications.
+Related Standards is the map of public specifications this December 2026 draft sits beside. It is not a claim that Agentic Trade Standard or SACP replaces those specifications.
 
 ### What is AEO?
 
@@ -96,9 +96,9 @@ Answer engine optimization is the practice of writing a page so an answer engine
 
 Search engine optimization is the practice of making a page easy for a crawler to fetch and understand. On this site that means titles, descriptions, canonical URLs, and visible text. It is not a promise of rank.
 
-### Is the Agent Trade Standard an ISO standard?
+### Is the Agentic Trade Standard an ISO standard?
 
-No. Agent Trade Standard / SACP is a December 2026 open draft. It has been proposed to ISO/TC 321 via SIS. It is not an adopted ISO standard and it is not an ISO publication.
+No. Agentic Trade Standard / SACP is a December 2026 open draft. It has been proposed to ISO/TC 321 via SIS. It is not an adopted ISO standard and it is not an ISO publication.
 
 ### Where is llms.txt?
 

@@ -1,7 +1,7 @@
 {
   "protocol": "sacp",
   "version": "1.3.0-draft",
-  "name": "Agent Trade Standard",
+  "name": "Agentic Trade Standard",
   "capabilities": ["catalog.search", "catalog.product", "shipping.quote", "negotiation.offer", "collection.items", "checkout.handoff", "checkout.status", "terms.binding", "agent.lane", "rest.profile"],
   "endpoints": {
     "catalog_search": "/module/sacp/api/catalog/search",

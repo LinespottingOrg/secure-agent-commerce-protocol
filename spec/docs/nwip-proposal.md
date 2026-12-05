@@ -2,7 +2,7 @@
 
 **Status**: Proposal only. SACP is an open draft from LineSpotting AB. This text has been proposed to ISO/TC 321 via SIS. It is not an ISO standard, and it is not a certification.
 
-**Proposed title**: Transaction assurance in E-commerce — Principles and framework for AI agent-assisted commerce (SACP / Agent Trade Standard)
+**Proposed title**: Transaction assurance in E-commerce — Principles and framework for AI agent-assisted commerce (SACP / Agentic Trade Standard)
 
 **Proposed committee**: ISO/TC 321 (Transaction assurance in E-commerce), Working Group 5 (AI application)
 

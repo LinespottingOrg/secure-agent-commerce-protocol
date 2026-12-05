@@ -207,7 +207,7 @@ Webhooks are optional (`webhooks: true` in discovery). The agent gives a `webhoo
 
 ## Conformance levels
 
-A shop declares one level in `extensions.rest.level`. A higher level includes every requirement of the lower one. The keywords are those of RFC 2119 and RFC 8174. The numbers in this profile (a 300 second signature window, 60 seconds of skew, 24 hours to 30 days of idempotency retention, a 1 MiB body, 12 months of deprecation notice, the webhook retry schedule, 10 minute cursors) are **draft defaults, open for feedback**: open an issue on the Agent Trade Standard repository. Report vulnerabilities to security@agenttradestandard.org.
+A shop declares one level in `extensions.rest.level`. A higher level includes every requirement of the lower one. The keywords are those of RFC 2119 and RFC 8174. The numbers in this profile (a 300 second signature window, 60 seconds of skew, 24 hours to 30 days of idempotency retention, a 1 MiB body, 12 months of deprecation notice, the webhook retry schedule, 10 minute cursors) are **draft defaults, open for feedback**: open an issue on the Agentic Trade Standard repository. Report vulnerabilities to the `securityEmail` in sacp.identity.json.
 
 | Level | For | In short |
 |---|---|---|

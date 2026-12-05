@@ -16,7 +16,7 @@ class Sacp extends Module
         $this->name = 'sacp';
         $this->tab = 'checkout';
         $this->version = '1.3.0';
-        $this->author = 'Agent Trade Standard';
+        $this->author = 'Agentic Trade Standard';
         $this->need_instance = 0;
         $this->bootstrap = true;
         parent::__construct();

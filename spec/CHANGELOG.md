@@ -1,8 +1,8 @@
 # Changelog
 
-What changed in each version of the Agent Trade Standard (SACP).
+What changed in each version of the Agentic Trade Standard (SACP).
 
-The public name in this draft is Agent Trade Standard (SACP). The spelled-out expansion is not fixed in this text. Drafts through 1.3.0-draft were first published as AgentHandel Standard, with the expansion Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values still use `https://agenthandelstandard.se/` so this draft stays interoperable. The human-readable home is https://agenttradestandard.org.
+The public name is Agentic Trade Standard (SACP). The spelled-out expansion is Standard Agent Commerce Protocol. Drafts through 1.3.0-draft were first published as AgentHandel Standard, with the expansion Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values still use `https://agenthandelstandard.se/` so this draft stays interoperable. The human-readable home is the `site` field in [sacp.identity.json](../sacp.identity.json).
 
 ## 1.3.0-draft · 2026-12-05
 

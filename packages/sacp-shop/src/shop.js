@@ -20,8 +20,8 @@ const ERRORS = JSON.parse(
   readFileSync(join(dirname(fileURLToPath(import.meta.url)), "errors.json"), "utf8"),
 );
 const IDENTITY_FALLBACK = {
-  publicName: "Agent Trade Standard",
-  site: "https://agenttradestandard.org",
+  publicName: "Agentic Trade Standard",
+  site: "https://agentictradestandard.org",
 };
 
 function loadIdentity() {

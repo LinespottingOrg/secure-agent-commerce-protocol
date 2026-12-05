@@ -1,6 +1,6 @@
 # Security
 
-Report vulnerabilities in this repository to security@agenttradestandard.org. There is no phone number for reports.
+Report vulnerabilities in this repository to the `securityEmail` in [sacp.identity.json](sacp.identity.json). There is no phone number for reports.
 
 Please include the plugin or file, the version or commit, and enough detail to reproduce the issue. Do not open a public issue for an unfixed vulnerability, and do not include secrets or personal data in the report.
 

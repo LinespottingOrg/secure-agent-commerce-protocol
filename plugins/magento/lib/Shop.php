@@ -207,8 +207,8 @@ final class Shop
             return $cached;
         }
         $fallback = [
-            'publicName' => 'Agent Trade Standard',
-            'site' => 'https://agenttradestandard.org',
+            'publicName' => 'Agentic Trade Standard',
+            'site' => 'https://agentictradestandard.org',
         ];
         $dir = __DIR__;
         for ($i = 0; $i < 6; $i++) {

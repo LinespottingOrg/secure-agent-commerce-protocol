@@ -1,4 +1,4 @@
-# Protocol standards — Agent Trade Standard
+# Protocol standards — Agentic Trade Standard
 
 Related Standards. December 2026 draft. Not an adopted ISO standard.
 
@@ -50,7 +50,7 @@ The example file is [example-well-known-sacp.json](https://agenthandelstandard.s
 | --- | --- |
 | `protocol` | sacp |
 | `version` | 1.1.0-draft |
-| `name` | Agent Trade Standard |
+| `name` | Agentic Trade Standard |
 | `capabilities` | catalog.search, catalog.product, shipping.quote, checkout.handoff |
 | `endpoints.catalog_search` | `/wp-json/agent-commerce/v1/catalog/search` |
 | `endpoints.shipping_quote` | `/wp-json/agent-commerce/v1/shipping/quote` |
@@ -86,7 +86,7 @@ Not in the IANA Well-Known URIs registry fetched on 2 December 2026. The missing
 
 The skeleton file declares `openapi: 3.1.0`. That version string is the [OpenAPI Specification v3.1.0](https://spec.openapis.org/oas/v3.1.0), a language-agnostic description of HTTP APIs. Read the rendered skeleton at [/spec/](https://agenthandelstandard.se/spec/) and the file at [/files/sacp-v1.yaml](https://agenthandelstandard.se/files/sacp-v1.yaml). This page does not invent schemas.
 
-The file info title is Agent Trade Standard / SACP API, version 1.3.0-draft. Its description says catalog search, shipping quotes, and payment handoff. The server URL is `https://example.com/wp-json/agent-commerce/v1`. Success responses are descriptions only. There is no response content and no response schema.
+The file info title is Agentic Trade Standard / SACP API, version 1.3.0-draft. Its description says catalog search, shipping quotes, and payment handoff. The server URL is `https://example.com/wp-json/agent-commerce/v1`. Success responses are descriptions only. There is no response content and no response schema.
 
 ### Which OpenAPI version does the file declare?
 
@@ -192,7 +192,7 @@ No claim of that kind is made here. The discovery example only names ekrona, dig
 
 ## Mini FAQ
 
-### Is Agent Trade Standard an adopted ISO standard?
+### Is Agentic Trade Standard an adopted ISO standard?
 
 No. This is a December 2026 draft from LineSpotting AB. The NWIP is a proposal via SIS. ISO has not published this document.
 
@@ -214,7 +214,7 @@ No. They are not unified. The architecture says /.well-known/sacp.json or /.well
 
 ### What keys does the canonical discovery example set?
 
-protocol is sacp, version is 1.1.0-draft, and name is Agent Trade Standard. capabilities include negotiation.offer, collection.items, and checkout.handoff. payment_handoff is swish, iban, card, and crypto. identity_handoff is bankid. extensions.future_rails is ekrona and digital_euro.
+protocol is sacp, version is 1.1.0-draft, and name is Agentic Trade Standard. capabilities include negotiation.offer, collection.items, and checkout.handoff. payment_handoff is swish, iban, card, and crypto. identity_handoff is bankid. extensions.future_rails is ekrona and digital_euro.
 
 ### Does the discovery example include a product endpoint?
 

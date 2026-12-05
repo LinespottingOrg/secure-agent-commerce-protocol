@@ -1,6 +1,6 @@
 # Contributing
 
-Issues are the feedback channel. Security reports go to security@agenttradestandard.org and not to a public issue. There is no phone contact.
+Issues are the feedback channel. Security reports go to the `securityEmail` in [sacp.identity.json](sacp.identity.json) and not to a public issue. There is no phone contact.
 
 - Specification text in `spec/` is CC BY 4.0. Say what changed in `spec/CHANGELOG.md`. Keep schema `$ref` paths relative to `spec/schemas/`.
 - Plugin code is Apache-2.0. Do not put secrets, phone numbers, or the word `linespotting` in a package name or slug. Use `sacp` or `agenttradestandard`.

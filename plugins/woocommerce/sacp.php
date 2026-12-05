@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: SACP for WooCommerce
- * Description: SACP (Agent Trade Standard) discovery, catalog and checkout handoff for WooCommerce. Does not take card payments.
+ * Description: SACP (Agentic Trade Standard) discovery, catalog and checkout handoff for WooCommerce. Does not take card payments.
  * Version: 1.3.0
- * Author: Agent Trade Standard
+ * Author: Agentic Trade Standard
  * License: Apache-2.0
  * Text Domain: sacp
  * Requires Plugins: woocommerce

@@ -1,11 +1,11 @@
-# Agent Trade Standard (SACP)
+# Agentic Trade Standard (SACP)
 
 SACP is an HTTP profile for AI-agent shopping and checkout. An agent reads a shop's discovery document, searches the catalog, and receives a checkout handoff. The merchant stays merchant of record. The call does not carry a card number or a private key.
 
-- Site: https://agenttradestandard.org
+- Site: the `site` field in [sacp.identity.json](sacp.identity.json)
 - Specification: [spec/](spec/) (text CC BY 4.0)
 - Reference plugins: [plugins/](plugins/) (code Apache-2.0)
-- Security contact: security@agenttradestandard.org
+- Security contact: the `securityEmail` field in [sacp.identity.json](sacp.identity.json)
 
 This is open draft 1.3.0-draft from LineSpotting AB. It has been proposed to ISO/TC 321 via SIS. It is not an ISO standard and it defines no certification. Feedback is through [GitHub Issues](https://github.com/LinespottingOrg/standard-agent-commerce-protocol/issues).
 
@@ -49,4 +49,4 @@ Node 22 and PHP 8.1 or newer with sodium are required. Runtime code has no third
 
 ## Names
 
-The public name in this draft is Agent Trade Standard (SACP). The spelled-out expansion is not fixed in this text. Earlier drafts said Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values from 1.3.0-draft still use `https://agenthandelstandard.se/` so existing documents stay interoperable. The canonical site and security contact are recorded in [sacp.identity.json](sacp.identity.json).
+The public name is Agentic Trade Standard (SACP). The spelled-out expansion is Standard Agent Commerce Protocol. The Swedish name is Agenthandelstandard. Earlier drafts said Swedish Agent Commerce Protocol. Problem `type` URIs and schema `$id` values from 1.3.0-draft still use `https://agenthandelstandard.se/` so existing documents stay interoperable. The canonical site is the `site` field in [sacp.identity.json](sacp.identity.json). `agenttradestandard.org` is a redirect alias, with the other hostnames in `redirectAliases`, and each 301s to that site.

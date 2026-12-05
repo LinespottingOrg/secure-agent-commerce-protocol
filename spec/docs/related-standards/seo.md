@@ -1,10 +1,10 @@
-# SEO standards — Agent Trade Standard
+# SEO standards — Agentic Trade Standard
 
 Canonical: https://agenthandelstandard.se/related-standards/seo/
 
 > Note from 1.3.0-draft: this page analyses the 1.0.0 OpenAPI skeleton (no response schemas, bodies as open objects). The OpenAPI document of 1.3.0-draft supersedes it: see [OpenAPI](https://agenthandelstandard.se/spec/) and the [REST profile](https://agenthandelstandard.se/api/). Statements below about the skeleton describe 1.0.0.
 
-Description: SEO for the Agent Trade Standard draft: sitemaps, robots.txt, canonical URLs, preview tags, and structured data. A December 2026 draft, not a ranking claim.
+Description: SEO for the Agentic Trade Standard draft: sitemaps, robots.txt, canonical URLs, preview tags, and structured data. A December 2026 draft, not a ranking claim.
 
 Kicker: Related Standards
 
@@ -150,7 +150,7 @@ Mark a technical document as `TechArticle` when that is what it is, and name the
 
 ### What this draft does
 
-The home page is a `TechArticle` named Agent Trade Standard, in language `en`, dated 2026-12-02, with author and publisher `Organization` LineSpotting AB. It does not state a telephone number or an email address. This page is a `FAQPage`. The OpenAPI skeleton describes catalog search, a product path, shipping quotes, and checkout handoff. Its success responses are descriptions only. It does not define a response schema, so this draft does not invent product JSON. The reference plugins do not create an order and they do not charge a card. See Plugins.
+The home page is a `TechArticle` named Agentic Trade Standard, in language `en`, dated 2026-12-02, with author and publisher `Organization` LineSpotting AB. It does not state a telephone number or an email address. This page is a `FAQPage`. The OpenAPI skeleton describes catalog search, a product path, shipping quotes, and checkout handoff. Its success responses are descriptions only. It does not define a response schema, so this draft does not invent product JSON. The reference plugins do not create an order and they do not charge a card. See Plugins.
 
 ### Mini FAQ
 
@@ -222,7 +222,7 @@ Write the title a person would use to recognize the page, then one h1, then head
 
 ### What this draft does
 
-This document's title is "SEO standards — Agent Trade Standard". The h1 is "SEO standards". Each practice on this page is an h2. The four parts under it are h3 lines. The two questions in each section are h4 lines. The page-level questions are h3 lines under one h2, and they are the only questions copied into the FAQPage script.
+This document's title is "SEO standards — Agentic Trade Standard". The h1 is "SEO standards". Each practice on this page is an h2. The four parts under it are h3 lines. The two questions in each section are h4 lines. The page-level questions are h3 lines under one h2, and they are the only questions copied into the FAQPage script.
 
 ### Mini FAQ
 
@@ -294,7 +294,7 @@ Link a real icon set and a manifest from the head, using the site's own name.
 
 ### What this draft does
 
-This site ships `/favicon.ico`, 32-pixel and 16-pixel PNG icons, an Apple touch icon, `/android-chrome-192x192.png`, and `/site.webmanifest`, which names Agent Trade Standard and starts at the home page.
+This site ships `/favicon.ico`, 32-pixel and 16-pixel PNG icons, an Apple touch icon, `/android-chrome-192x192.png`, and `/site.webmanifest`, which names Agentic Trade Standard and starts at the home page.
 
 ### Mini FAQ
 
@@ -316,7 +316,7 @@ SEO is not AEO. This page is about sitemaps, crawler rules, canonical URLs, prev
 
 No. This December 2026 draft does not claim a rank, a score, or a place in any result list.
 
-### Is the Agent Trade Standard draft an ISO standard?
+### Is the Agentic Trade Standard draft an ISO standard?
 
 No. It is a December 2026 draft. It is not an adopted ISO standard.
 

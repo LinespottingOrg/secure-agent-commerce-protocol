@@ -26,7 +26,7 @@ On this documentation host the root location the proposal names is `https://agen
 
 ### What it is not
 
-It is not a law, not an IETF standard, and not an ISO standard. The proposal page presents it as a proposal, with a public repository for discussion. It is not `robots.txt`: that file is a crawl preference, while `llms.txt` is a map an agent reads when it needs a topic. It is not a sitemap. A sitemap lists addresses for indexing. This file is a short guide, and the detail stays behind the links. It is not a substitute for the pages themselves. It is not required for Agent Trade Standard discovery, catalog, shipping, or payment handoff.
+It is not a law, not an IETF standard, and not an ISO standard. The proposal page presents it as a proposal, with a public repository for discussion. It is not `robots.txt`: that file is a crawl preference, while `llms.txt` is a map an agent reads when it needs a topic. It is not a sitemap. A sitemap lists addresses for indexing. This file is a short guide, and the detail stays behind the links. It is not a substitute for the pages themselves. It is not required for Agentic Trade Standard discovery, catalog, shipping, or payment handoff.
 
 ### Is llms.txt an RFC?
 
@@ -78,7 +78,7 @@ Publish a named group only when you want a preference that differs from the star
 
 ### What it is not
 
-The seven names are not a registry inside RFC 9309, not an ISO list, and not a single robot. Blocking one does not block the others. A training token is not a search token. Google-Extended and Applebot-Extended are controls on later use of crawled data. They are not proof that a separate crawler with that name fetched the page. A user-triggered token is not a promise that `robots.txt` will be honored. None of these tokens is Agent Trade Standard, and none of them charges a card or changes who the merchant of record is.
+The seven names are not a registry inside RFC 9309, not an ISO list, and not a single robot. Blocking one does not block the others. A training token is not a search token. Google-Extended and Applebot-Extended are controls on later use of crawled data. They are not proof that a separate crawler with that name fetched the page. A user-triggered token is not a promise that `robots.txt` will be honored. None of these tokens is Agentic Trade Standard, and none of them charges a card or changes who the merchant of record is.
 
 ### If a site names one token, has it named them all?
 
@@ -153,7 +153,7 @@ A merchant should serve the discovery document at the path that merchant’s imp
 
 ### What it is not
 
-The prefix is not a format. RFC 8615 does not define the JSON inside an Agent Trade Standard file. The three names are not one registered suffix, and this page does not claim that any of them has been registered. They are not `robots.txt` and they are not `llms.txt`. The llms.txt proposal discusses well-known URIs and rejects that location for its own file, because a well-known URI sits at the origin root and many publishers control only a path. That is why a markdown map and a discovery file can both exist and still mean different things. A well-known file does not charge a card and does not make the agent the merchant of record.
+The prefix is not a format. RFC 8615 does not define the JSON inside an Agentic Trade Standard file. The three names are not one registered suffix, and this page does not claim that any of them has been registered. They are not `robots.txt` and they are not `llms.txt`. The llms.txt proposal discusses well-known URIs and rejects that location for its own file, because a well-known URI sits at the origin root and many publishers control only a path. That is why a markdown map and a discovery file can both exist and still mean different things. A well-known file does not charge a card and does not make the agent the merchant of record.
 
 ### Why do discovery files use /.well-known/?
 
@@ -171,7 +171,7 @@ https://schema.org/speakable
 
 ### What a site should publish
 
-Nothing, unless the merchant chooses to mark a short passage that is already on the page. The property is used on Article and WebPage. The value can be a URL that points at an element id, or a SpeakableSpecification that carries a CSS selector or an XPath. The page read for this note is schema.org’s own page for the property, including its development view of the vocabulary. It documents the property. It does not say every merchant page must carry it, and it does not define an Agent Trade Standard field.
+Nothing, unless the merchant chooses to mark a short passage that is already on the page. The property is used on Article and WebPage. The value can be a URL that points at an element id, or a SpeakableSpecification that carries a CSS selector or an XPath. The page read for this note is schema.org’s own page for the property, including its development view of the vocabulary. It documents the property. It does not say every merchant page must carry it, and it does not define an Agentic Trade Standard field.
 
 ### What it is not
 
@@ -261,7 +261,7 @@ The documents menu points the answer-engines note at https://agenthandelstandard
 
 Yes. The published robots.txt has one group, User-agent: *, with Allow: /. That group does not ask answer-engine crawlers to stay away. The file is a request, not a lock.
 
-### Is Agent Trade Standard an adopted ISO standard?
+### Is Agentic Trade Standard an adopted ISO standard?
 
 No. This is a December 2026 draft. It is not an adopted ISO standard.
 

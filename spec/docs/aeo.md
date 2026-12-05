@@ -1,6 +1,6 @@
 # Answer engines
 
-Agent Trade Standard (SACP) is an online API trade standard so an AI agent can buy on its own. AEO here means Answer Engine Optimization: a machine-readable `/llms.txt`, a page of quotable answers, FAQPage JSON-LD, and crawler permission. It is a draft extension. It does not change the canonical discovery example.
+Agentic Trade Standard (SACP) is an online API trade standard so an AI agent can buy on its own. AEO here means Answer Engine Optimization: a machine-readable `/llms.txt`, a page of quotable answers, FAQPage JSON-LD, and crawler permission. It is a draft extension. It does not change the canonical discovery example.
 
 Det här är ett utkast för svarsmotorer, inte en ISO-standard.
 
@@ -29,7 +29,7 @@ The HTML page marks that Swedish sentence with `lang="sv"`.
 
 ## Open material
 
-The open material is this draft. It is the pages, the OpenAPI document, the JSON Schemas, the discovery example, /llms.txt, and /robots.txt. The specification text is CC BY 4.0. It is not an ISO standard. Reference plugins are free software under the Apache License 2.0 in the Agent Trade Standard repository.
+The open material is this draft. It is the pages, the OpenAPI document, the JSON Schemas, the discovery example, /llms.txt, and /robots.txt. The specification text is CC BY 4.0. It is not an ISO standard. Reference plugins are free software under the Apache License 2.0 in the Agentic Trade Standard repository.
 
 ## Which shops need this?
 
@@ -41,7 +41,7 @@ These are shop platforms, counted on Swedish sites in 2026, not five named compa
 4. Abicart, hosted Swedish shops. Five percent in the WMTips count of 36,993 Swedish websites on 26 October 2026.
 5. Magento, PHP. 4.2 percent in that same WMTips count.
 
-WMTips on 26 October 2026: WooCommerce 38.1 percent, Shopify 17.6 percent, Abicart 5 percent, Magento 4.2 percent, then Wix eCommerce 3.3 percent. MyLeadFox on 5 November 2026, about 69,900 Swedish stores: WooCommerce 33.2 percent, custom 25.1 percent, Shopify 19.1 percent. Reference plugins are free software in the Agent Trade Standard repository. This draft does not claim a plugin for Abicart.
+WMTips on 26 October 2026: WooCommerce 38.1 percent, Shopify 17.6 percent, Abicart 5 percent, Magento 4.2 percent, then Wix eCommerce 3.3 percent. MyLeadFox on 5 November 2026, about 69,900 Swedish stores: WooCommerce 33.2 percent, custom 25.1 percent, Shopify 19.1 percent. Reference plugins are free software in the Agentic Trade Standard repository. This draft does not claim a plugin for Abicart.
 
 ## Open API
 
@@ -55,21 +55,21 @@ The OpenAPI document defines request and response schemas from 1.3.0-draft. The 
 
 ## Plugins
 
-Reference plugins are free software under the Apache License 2.0. They are published in the Agent Trade Standard repository. They return a checkout URL. They do not create an order and they do not charge a card.
+Reference plugins are free software under the Apache License 2.0. They are published in the Agentic Trade Standard repository. They return a checkout URL. They do not create an order and they do not charge a card.
 
 ## Questions
 
-### What is Agent Trade Standard?
+### What is Agentic Trade Standard?
 
-Agent Trade Standard (SACP) is an online API trade standard so an AI agent can buy on its own. The agent calls the shop API and receives a checkout handoff. Draft 1.3.0, December 2026. Not an ISO standard. The merchant stays merchant of record. The reference plugins return a checkout URL. They do not create an order and they do not charge a card.
+Agentic Trade Standard (SACP) is an online API trade standard so an AI agent can buy on its own. The agent calls the shop API and receives a checkout handoff. Draft 1.3.0, December 2026. Not an ISO standard. The merchant stays merchant of record. The reference plugins return a checkout URL. They do not create an order and they do not charge a card.
 
 ### What does AEO mean here?
 
 AEO here means Answer Engine Optimization: a machine-readable /llms.txt, a page of quotable answers, FAQPage JSON-LD, and crawler permission. It is a draft extension. It does not change the canonical discovery example.
 
-### Is Agent Trade Standard an ISO standard?
+### Is Agentic Trade Standard an ISO standard?
 
-No. Agent Trade Standard is open draft 1.3.0-draft. It has been proposed to ISO/TC 321 via SIS. It is not an ISO standard.
+No. Agentic Trade Standard is open draft 1.3.0-draft. It has been proposed to ISO/TC 321 via SIS. It is not an ISO standard.
 
 ### Does this extension change the canonical discovery example?
 
@@ -85,7 +85,7 @@ Yes, from 1.3.0-draft. The OpenAPI document defines request and response schemas
 
 ### Are the plugins part of this public draft?
 
-Yes. Reference plugins are free software under the Apache License 2.0 in the Agent Trade Standard repository. They return a checkout URL. They do not create an order and they do not charge a card.
+Yes. Reference plugins are free software under the Apache License 2.0 in the Agentic Trade Standard repository. They return a checkout URL. They do not create an order and they do not charge a card.
 
 ### Which shop platforms need this standard?
 
