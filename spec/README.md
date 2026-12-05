@@ -1,0 +1,23 @@
+# Secure Agent Commerce Protocol, draft 1.3.0
+
+Specification text for the Agent Trade Standard (SACP).
+
+| Path | Contents |
+|---|---|
+| [docs/](docs/) | Human-readable profile, including the REST rules in [docs/api.md](docs/api.md) |
+| [schemas/](schemas/) | JSON Schemas. Relative `$ref` values point at siblings in this directory. |
+| [openapi/sacp-v1.yaml](openapi/sacp-v1.yaml) | OpenAPI 3.1 |
+| [discovery/](discovery/) | Discovery examples |
+| [examples/](examples/) | Message examples and RFC 9421 test vectors |
+| [schemas/sacp-error-registry.json](schemas/sacp-error-registry.json) | Error registry |
+| [CHANGELOG.md](CHANGELOG.md) | Version history |
+
+## License and attribution
+
+Specification text is © 2026 LineSpotting AB and licensed under [CC BY 4.0](../LICENSE-spec).
+
+This text is adapted from the AgentHandel Standard draft at commit `fe1ad47` of `LinespottingOrg/AgentHandelStandard`. The expansion was renamed from Swedish Agent Commerce Protocol to Secure Agent Commerce Protocol. The public name is Agent Trade Standard (SACP).
+
+Schema `$id` values and problem `type` URIs remain on `https://agenthandelstandard.se/` for this draft. The site for the standard is https://agenttradestandard.org.
+
+Reference plugin code is not part of the specification. It is Apache-2.0 and lives in [../plugins](../plugins).
