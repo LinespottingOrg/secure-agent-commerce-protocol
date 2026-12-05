@@ -60,7 +60,7 @@ jobs:
             echo "plugin tree must not say linespotting"
             exit 1
           fi
-          if grep -R -n -E --exclude-dir=node_modules --exclude=package-lock.json --exclude=LICENSE --exclude=LICENSE-spec 'tel:|\+[1-9][0-9]{7,}' .; then
+          if grep -R -n -E --exclude-dir=node_modules --exclude-dir=.git --exclude=package-lock.json --exclude=LICENSE --exclude=LICENSE-spec --exclude=ci.yml 'tel:|\+[1-9][0-9]{7,}' .; then
             echo "unexpected phone number"
             exit 1
           fi
